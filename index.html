@@ -1,0 +1,1273 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Fatima Soharwardi | Full Stack Web Developer</title>
+<meta name="description" content="Fatima Soharwardi is a full stack web developer from Karachi building web apps with PHP, Laravel and MySQL.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a quiet, high-end light page. Big serif headlines with one italic green word, floating pill navigation,
+   fine hairlines, soft layered shadows and a small arched portrait. Motion is slow and subtle. */
+:root {
+  --bg: #F6F7F5;
+  --surface: #FFFFFF;
+  --ink: #0F1B1A;
+  --muted: #5A6865;
+  --line: #E1E6E3;
+  --accent: #0B6B57;
+  --accent-ink: #07463A;
+  --accent-soft: #E5F2ED;
+  --accent-mid: #BFE0D3;
+  --gold: #B8893B;
+  --gold-soft: #F7EEDB;
+  --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --radius: 18px;
+  --shadow: 0 1px 2px rgba(15,27,26,.04), 0 12px 32px -16px rgba(15,27,26,.18);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; }
+p { margin: 0; }
+img { display: block; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02em; line-height: 1.02; margin: 0; text-wrap: balance; }
+h3, h4 { font-family: var(--font-body); font-weight: 600; letter-spacing: -0.015em; line-height: 1.2; margin: 0; text-wrap: balance; }
+h1 em, h2 em, blockquote em { font-style: italic; color: var(--accent); }
+.eyebrow { display: inline-flex; align-items: center; gap: 12px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--accent); }
+
+/* progress + nav */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 30; }
+.progress { position: fixed; left: 0; right: 0; top: env(safe-area-inset-top, 0px); height: 2px; z-index: 40; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--accent), #35B58F); }
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; padding-block: 14px 0; pointer-events: none; }
+.pill-nav { pointer-events: auto; max-width: 1040px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 8px 8px 24px; border-radius: 999px; background: rgba(255,255,255,.78); backdrop-filter: blur(16px) saturate(1.4); border: 1px solid rgba(15,27,26,.08); box-shadow: 0 10px 34px -18px rgba(15,27,26,.35); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--serif); font-size: 1.45rem; letter-spacing: -.01em; line-height: 1; white-space: nowrap; }
+.brand i { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); display: block; }
+.nav-links { display: flex; gap: 6px; font-size: 14px; color: var(--muted); }
+.nav-links a { text-decoration: none; padding: 8px 13px; border-radius: 999px; transition: background .15s ease, color .15s ease; }
+.nav-links a:hover { color: var(--ink); background: rgba(15,27,26,.05); }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font-size: 14px; font-weight: 500; text-decoration: none; border: 1px solid var(--ink); background: var(--ink); color: #fff; cursor: pointer; font-family: var(--font-body); transition: transform .2s ease, background .2s ease, box-shadow .2s ease; white-space: nowrap; }
+.btn:hover { transform: translateY(-2px); background: var(--accent-ink); border-color: var(--accent-ink); box-shadow: 0 14px 28px -12px rgba(7,70,58,.6); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: #BFC9C5; }
+.btn.ghost:hover { background: var(--surface); border-color: var(--ink); box-shadow: none; }
+.btn.sm { padding: 10px 20px; }
+
+/* grain */
+.grain { position: relative; }
+.grain::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .05; mix-blend-mode: multiply; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+
+/* hero */
+.hero { position: relative; padding-block: 56px 96px; overflow: hidden; margin-top: -68px; padding-top: 148px; }
+.hero::before { content: ""; position: absolute; right: -12%; top: -25%; width: 75%; height: 130%; background: radial-gradient(closest-side, rgba(11,107,87,.15), transparent 70%); pointer-events: none; }
+.hero::after { z-index: 0; }
+.hero .blob2 { position: absolute; left: -16%; bottom: -45%; width: 60%; height: 100%; background: radial-gradient(closest-side, rgba(184,137,59,.12), transparent 70%); pointer-events: none; }
+.hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 64px; align-items: center; }
+.hero-grid > * { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+.hero-grid > *:nth-child(2) { animation-delay: .15s; }
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } }
+.status { display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px 7px 12px; border: 1px solid var(--line); background: rgba(255,255,255,.8); border-radius: 999px; font-size: 13px; color: var(--muted); margin-bottom: 30px; }
+.status i { width: 8px; height: 8px; border-radius: 50%; background: #1E9E6A; box-shadow: 0 0 0 4px #DDF2E7; animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 50% { box-shadow: 0 0 0 7px rgba(30,158,106,.08); } }
+.hero h1 { font-size: clamp(3.2rem, 8vw, 6.6rem); line-height: .98; }
+.hero .lead { margin-top: 28px; font-size: 1.15rem; color: var(--muted); max-width: 50ch; }
+.cta { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; }
+.facts { margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px 36px; font-size: 14px; color: var(--muted); }
+.facts b { color: var(--ink); font-weight: 500; }
+.portrait { position: relative; width: 100%; max-width: 300px; margin-left: auto; }
+.portrait .frame { aspect-ratio: 4 / 5; border-radius: 999px 999px 24px 24px; overflow: hidden; background: var(--accent-soft); box-shadow: 0 0 0 1px rgba(15,27,26,.1), 0 0 0 8px rgba(255,255,255,.7), 0 34px 60px -34px rgba(7,70,58,.5); }
+.portrait .frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.portrait .cap { margin-top: 22px; text-align: center; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+
+/* marquee */
+.marq { border-block: 1px solid var(--line); background: var(--surface); overflow: hidden; }
+.marq-track { display: flex; width: max-content; animation: slide 40s linear infinite; }
+.marq span { font-family: var(--serif); font-size: 1.7rem; padding: 18px 28px; white-space: nowrap; color: var(--ink); }
+.marq span:nth-child(even) { font-style: italic; color: var(--accent); }
+.marq span::after { content: "✦"; margin-left: 56px; font-style: normal; font-size: .6em; color: var(--gold); vertical-align: middle; }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+/* sections */
+section { padding-block: 112px; border-top: 1px solid var(--line); }
+section.nb { border-top: 0; }
+.sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: 56px; margin-bottom: 56px; align-items: end; }
+.sec-head h2 { font-size: clamp(2.6rem, 5.6vw, 4.4rem); margin-top: 16px; }
+.sec-head p { color: var(--muted); max-width: 46ch; justify-self: end; }
+
+/* reveal */
+.js .rv { opacity: .35; transform: translateY(24px); }
+.js .rv.in { opacity: 1; transform: none; }
+.rv { transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+
+/* spotlight */
+.spot { position: relative; overflow: hidden; }
+.spot::before { content: ""; position: absolute; inset: 0; background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(11,107,87,.10), transparent 65%); opacity: 0; transition: opacity .25s ease; pointer-events: none; z-index: 0; }
+.spot:hover::before { opacity: 1; }
+.spot > * { position: relative; z-index: 1; }
+
+/* at a glance */
+.glance { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--ink); }
+.g { padding: 36px 24px 34px 0; min-width: 0; }
+.g + .g { padding-left: 28px; border-left: 1px solid var(--line); }
+.g .num { font-family: var(--serif); font-size: clamp(3.6rem, 7vw, 5.6rem); line-height: .9; letter-spacing: -.03em; color: var(--accent); }
+.g p { margin-top: 14px; color: var(--muted); font-size: 14.5px; line-height: 1.5; max-width: 22ch; }
+
+/* about */
+.about-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 64px; }
+.prose p + p { margin-top: 20px; }
+.prose p { max-width: 60ch; font-size: 1.06rem; }
+.prose p:first-child::first-line { color: var(--ink); font-weight: 500; }
+.about-side { display: grid; gap: 14px; align-content: start; }
+.mini { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); }
+.mini h3 { font-size: 1.05rem; margin-bottom: 6px; }
+.mini p { color: var(--muted); font-size: 15px; }
+
+/* projects */
+.rail-bar { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 0; }
+.rail-bar .sec-head { margin-bottom: 56px; flex: 1; min-width: 0; }
+.rail-ctl { display: none; gap: 8px; flex: none; }
+.arrow { width: 46px; height: 46px; border-radius: 50%; border: 1px solid #BFC9C5; background: var(--surface); color: var(--ink); cursor: pointer; display: grid; place-items: center; font-size: 18px; transition: background .15s ease, color .15s ease; }
+.arrow:hover:not(:disabled) { background: var(--ink); color: #fff; border-color: var(--ink); }
+.arrow:disabled { opacity: .35; cursor: default; }
+.rail { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.rail-hint { display: none; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.pcard { background: var(--surface); border: 1px solid var(--line); border-radius: 26px; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease; min-width: 0; }
+.pcard:hover { transform: translateY(-6px); box-shadow: 0 40px 70px -40px rgba(7,70,58,.5); border-color: var(--accent-mid); }
+.pc-top { position: relative; height: 150px; border-bottom: 1px solid var(--line); padding: 20px 22px; display: flex; justify-content: space-between; align-items: flex-start; overflow: hidden; }
+.pc-top.a { background: radial-gradient(120% 120% at 100% 0%, #CDE9DD, #E8F4EF 60%, #F2F9F6); }
+.pc-top.b { background: radial-gradient(120% 120% at 100% 0%, #F1DFB3, #F7EBCF 60%, #FBF4E3); }
+.pc-chip { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; background: rgba(255,255,255,.9); border-radius: 999px; padding: 5px 12px; color: var(--accent-ink); }
+.pc-top.b .pc-chip { color: #7A5210; }
+.pc-art { position: absolute; right: 22px; bottom: 20px; display: grid; gap: 7px; }
+.pc-art i { display: block; height: 8px; border-radius: 4px; background: rgba(255,255,255,.95); }
+.pc-art.led { width: 170px; grid-template-columns: 1fr 1fr; }
+.pc-art.dots { grid-auto-flow: column; align-items: center; gap: 0; }
+.pc-art.dots b { width: 20px; height: 20px; border-radius: 50%; background: #fff; border: 2px solid var(--gold); display: block; }
+.pc-art.dots i { width: 30px; height: 2px; background: var(--gold); border-radius: 0; }
+.pc-body { padding: 26px 28px 28px; display: flex; flex-direction: column; flex: 1; }
+.pc-meta { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+.pc-body h3 { font-family: var(--serif); font-weight: 400; font-size: 2.6rem; letter-spacing: -.02em; margin-top: 10px; line-height: 1; }
+.pc-sub { color: var(--accent-ink); font-weight: 500; font-size: 15px; margin-top: 8px; line-height: 1.35; }
+.pc-desc { margin-top: 14px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.pc-body details { margin-top: 18px; border-top: 1px solid var(--line); }
+.pc-body summary { list-style: none; cursor: pointer; padding: 14px 0; font-size: 14px; font-weight: 500; display: flex; justify-content: space-between; align-items: center; }
+.pc-body summary::-webkit-details-marker { display: none; }
+.pc-body summary::after { content: "+"; font-size: 1.4rem; color: var(--accent); line-height: 1; transition: transform .2s ease; }
+.pc-body details[open] summary::after { transform: rotate(45deg); }
+.pc-list { list-style: none; margin: 0 0 8px; padding: 0; }
+.pc-list li { display: flex; gap: 14px; padding: 9px 0; border-top: 1px dashed var(--line); font-size: 14.5px; align-items: baseline; }
+.pc-list li span { font-family: var(--font-mono); font-size: 11px; color: var(--accent); min-width: 20px; }
+.pc-focus { margin-top: 6px; padding: 14px 16px; background: var(--accent-soft); border-radius: 14px; color: var(--accent-ink); font-size: 14px; line-height: 1.55; }
+.pc-focus b { font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 18px; }
+.tag { font-family: var(--font-mono); font-size: 11.5px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); }
+
+
+
+
+/* cards without art: coloured top edge */
+.rail > .pcard { border-top-width: 3px; }
+.rail > .pcard:nth-child(4n+1) { border-top-color: var(--accent); }
+.rail > .pcard:nth-child(4n+2) { border-top-color: var(--gold); }
+.rail > .pcard:nth-child(4n+3) { border-top-color: #3F78AE; }
+.rail > .pcard:nth-child(4n) { border-top-color: #9A4A86; }
+.pc-body { padding-top: 30px; }
+
+/* compact work-with-me cards */
+.wm.compact { gap: 14px; }
+.wm.compact .wm-card { padding: 22px 24px 22px; border-radius: 20px; }
+.wm.compact .wm-card h3 { font-size: 1.55rem; margin: 10px 0 6px; }
+.wm.compact .wm-card p { font-size: 14.5px; line-height: 1.55; }
+.wm-cta { margin-top: 32px; display: flex; justify-content: center; }
+
+/* 3D touch */
+.hero-grid { perspective: 1400px; }
+.portrait { perspective: 900px; }
+.portrait .halo { position: absolute; left: 0; right: 0; top: 0; aspect-ratio: 4 / 5; border-radius: 999px 999px 24px 24px; border: 1px solid var(--gold); background: linear-gradient(160deg, var(--gold-soft), transparent 70%); transform: translate3d(calc(20px + var(--px, 0) * -14px), calc(20px + var(--py, 0) * -14px), 0) rotateX(calc(var(--py, 0) * -8deg)) rotateY(calc(var(--px, 0) * 8deg)); transition: transform .25s ease-out; }
+.portrait .frame { position: relative; z-index: 1; transform: rotateX(calc(var(--py, 0) * -8deg)) rotateY(calc(var(--px, 0) * 8deg)); transition: transform .25s ease-out; }
+html .tilt, html .tilt:hover, .js .rv.in.tilt { transform: perspective(900px) rotateX(calc(var(--py, 0) * -6deg)) rotateY(calc(var(--px, 0) * 6deg)) translateY(var(--lift, 0px)); transition: transform .18s ease-out, box-shadow .3s ease, border-color .3s ease, opacity .9s ease; will-change: transform; }
+html .tilt:hover { --lift: -6px; }
+@media (prefers-reduced-motion: reduce) { .portrait .halo, .portrait .frame { transition: none; transform: none; } }
+
+/* services list */
+.svc-list { border-top: 1px solid var(--ink); }
+.svc-row { display: grid; grid-template-columns: 56px minmax(0, .9fr) minmax(0, 1.1fr); gap: 24px; align-items: center; padding: 30px 0; border-bottom: 1px solid var(--line); transition: background .25s ease, padding .25s ease, opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+.svc-row:hover { background: var(--surface); padding-left: 18px; padding-right: 18px; }
+.svc-row .ico { width: 46px; height: 46px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; }
+.svc-row h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.8rem, 3.2vw, 2.5rem); letter-spacing: -.02em; line-height: 1.05; }
+.svc-row p { color: var(--muted); max-width: 50ch; }
+
+/* quote */
+.quote { background: var(--accent-soft); border-block: 1px solid var(--accent-mid); }
+.quote .qgrid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr); gap: 64px; align-items: end; }
+.quote blockquote { margin: 0; font-family: var(--serif); font-size: clamp(2.8rem, 7vw, 5.6rem); letter-spacing: -.03em; line-height: 1; color: var(--accent-ink); text-wrap: balance; }
+.quote cite { display: block; margin-top: 30px; font-style: normal; font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.quote .qside { color: #2D5B4F; max-width: 34ch; }
+
+/* principles */
+.pr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 28px; background: var(--surface); overflow: hidden; box-shadow: var(--shadow); }
+.pr { padding: 40px 40px 42px; min-width: 0; }
+.pr:nth-child(odd) { border-right: 1px solid var(--line); }
+.pr:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+.pr .ico { width: 46px; height: 46px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; margin-bottom: 22px; }
+.pr h3 { font-size: 1.3rem; margin-bottom: 10px; }
+.pr p { color: var(--muted); max-width: 42ch; }
+
+/* tiles */
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; min-width: 0; box-shadow: var(--shadow); transition: transform .3s cubic-bezier(.2,.7,.2,1), border-color .3s ease, opacity .9s cubic-bezier(.2,.7,.2,1); }
+.tile:hover { transform: translateY(-4px); border-color: var(--accent-mid); }
+.tile .k { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.tile h3 { font-family: var(--serif); font-weight: 400; font-size: 1.9rem; letter-spacing: -.02em; margin: 16px 0 10px; line-height: 1.05; }
+.tile p { color: var(--muted); font-size: 15px; }
+
+/* skills */
+.skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.skill { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; min-width: 0; box-shadow: var(--shadow); }
+.skill h3 { font-family: var(--font-mono); font-weight: 500; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 18px; }
+.skill ul { list-style: none; margin: 0; padding: 0; }
+.skill li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.skill li:last-child { border-bottom: 0; }
+.skill.learning { background: var(--gold-soft); border-color: #EBDDB9; }
+.skill.learning h3 { color: #7A5210; }
+.skill.learning li { border-color: #E8D9B3; }
+
+/* process */
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); counter-reset: s; }
+.step { padding: 28px 28px 8px 0; min-width: 0; }
+.step + .step { padding-left: 28px; border-left: 1px solid var(--line); }
+.step::before { counter-increment: s; content: "0" counter(s); font-family: var(--serif); font-style: italic; font-size: 3rem; line-height: 1; color: var(--accent); display: block; margin-bottom: 16px; }
+.step h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.step p { color: var(--muted); font-size: 15px; }
+
+/* journey */
+.tl { position: relative; max-width: 920px; margin: 0 auto; }
+.tl::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--ink); transform: translateX(-50%); }
+.tl-item { position: relative; width: 50%; padding: 0 48px 44px 0; text-align: right; }
+.tl-item:nth-child(even) { margin-left: 50%; padding: 0 0 44px 48px; text-align: left; }
+.tl-item::before { content: ""; position: absolute; top: 8px; right: -6px; width: 11px; height: 11px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px var(--bg); }
+.tl-item:nth-child(even)::before { right: auto; left: -6px; }
+.tl-item.now::before { background: var(--gold); }
+.tl-item .when { font-family: var(--font-mono); font-size: 12.5px; color: var(--accent-ink); letter-spacing: .06em; }
+.tl-item h3 { font-family: var(--serif); font-weight: 400; font-size: 1.9rem; letter-spacing: -.02em; margin: 6px 0; line-height: 1.05; }
+.tl-item p { font-size: 15px; color: var(--muted); }
+.tl-item:last-child { padding-bottom: 0; }
+
+/* background */
+.cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; }
+.col-title { font-family: var(--serif); font-weight: 400; font-size: 2.2rem; letter-spacing: -.02em; margin-bottom: 22px; }
+.entry { padding: 24px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; }
+.entry:last-child { border-bottom: 1px solid var(--line); }
+.entry .when { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); padding-top: 4px; }
+.entry h4 { font-size: 1.1rem; }
+.entry .org { color: var(--accent-ink); font-size: 14.5px; margin-top: 3px; }
+.entry p { color: var(--muted); font-size: 15px; margin-top: 10px; }
+.prog { display: inline-block; margin-top: 12px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 11px; border-radius: 999px; background: var(--gold-soft); color: #7A5210; }
+
+/* work with me */
+.wm { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.wm-card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 34px 30px; display: flex; flex-direction: column; min-width: 0; box-shadow: var(--shadow); transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, opacity .9s cubic-bezier(.2,.7,.2,1); }
+.wm-card:hover { transform: translateY(-6px); box-shadow: 0 40px 70px -40px rgba(7,70,58,.45); }
+.wm-card.hl { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), var(--shadow); }
+.wm-card .k { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.wm-card h3 { font-family: var(--serif); font-weight: 400; font-size: 2.1rem; letter-spacing: -.02em; margin: 14px 0 12px; line-height: 1.05; }
+.wm-card p { color: var(--muted); font-size: 15px; }
+.wm-card ul { margin: 20px 0 28px; padding: 0; list-style: none; }
+.wm-card li { padding: 10px 0 10px 28px; border-top: 1px solid var(--line); font-size: 14.5px; position: relative; }
+.wm-card li::before { content: ""; position: absolute; left: 3px; top: 18px; width: 10px; height: 6px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg) translateY(-50%); }
+.wm-card .btn { margin-top: auto; align-self: flex-start; }
+
+/* faq */
+.faq { max-width: 860px; }
+.faq details { border-top: 1px solid var(--line); }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary { list-style: none; cursor: pointer; padding: 24px 44px 24px 0; font-family: var(--serif); font-size: clamp(1.5rem, 2.6vw, 1.9rem); letter-spacing: -.015em; line-height: 1.15; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font-family: var(--font-body); font-size: 1.7rem; font-weight: 300; color: var(--accent); transition: transform .25s ease; }
+.faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq details p { color: var(--muted); padding: 0 44px 26px 0; max-width: 62ch; }
+
+/* contact */
+.contact { background: var(--ink); color: #fff; border-top: 0; position: relative; overflow: hidden; padding-block: 120px; }
+.contact::before { content: ""; position: absolute; right: -10%; top: -30%; width: 60%; height: 150%; background: radial-gradient(closest-side, rgba(53,181,143,.24), transparent 70%); pointer-events: none; }
+.contact .eyebrow { color: #7FD1B8; }
+.contact .eyebrow::before { background: #7FD1B8; }
+.contact-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.contact h2 { font-size: clamp(2.8rem, 6.4vw, 5.2rem); margin-top: 18px; line-height: .98; }
+.contact h2 em { color: #7FD1B8; }
+.contact .lead { margin-top: 24px; color: #B9C6C2; max-width: 46ch; font-size: 1.08rem; }
+.rows { display: grid; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; border-bottom: 1px solid #2A3A37; min-width: 0; }
+.row:first-child { border-top: 1px solid #2A3A37; }
+.row .k { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: #8FA19C; margin-bottom: 3px; }
+.row .v { overflow-wrap: anywhere; color: #fff; text-decoration: none; font-size: 1.05rem; }
+.row a.v:hover { color: #7FD1B8; }
+.copy { background: transparent; color: #fff; border: 1px solid #3A4C48; border-radius: 999px; padding: 7px 16px; font-size: 13px; cursor: pointer; font-family: var(--font-body); flex: none; }
+.copy:hover { border-color: #7FD1B8; color: #7FD1B8; }
+.actions { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; }
+.contact .btn { background: #fff; color: var(--ink); border-color: #fff; }
+.contact .btn:hover { background: #7FD1B8; border-color: #7FD1B8; color: var(--ink); }
+.contact .btn.ghost { background: transparent; color: #fff; border-color: #3A4C48; }
+.contact .btn.ghost:hover { background: transparent; border-color: #7FD1B8; color: #7FD1B8; }
+footer { background: var(--ink); color: #8FA19C; font-size: 13px; padding-bottom: 30px; }
+footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; border-top: 1px solid #2A3A37; padding-top: 24px; }
+footer a { text-decoration: none; }
+footer a:hover { color: #7FD1B8; }
+
+@media (max-width: 1000px) {
+  .skills, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .step:nth-child(3) { padding-left: 0; border-left: 0; }
+  .step:nth-child(n+3) { border-top: 1px solid var(--line); margin-top: 16px; }
+  .tiles, .wm { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nav-links a { padding: 8px 10px; }
+}
+@media (max-width: 820px) {
+  .hero { padding-top: 112px; padding-bottom: 64px; margin-top: -68px; }
+  .hero-grid, .sec-head, .about-grid, .cols, .contact-grid, .quote .qgrid { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  .portrait { margin: 8px auto 0; max-width: 240px; }
+  .sec-head { gap: 16px; margin-bottom: 36px; }
+  .sec-head p { justify-self: start; }
+  .rail-bar .sec-head { margin-bottom: 26px; }
+  section { padding-block: 72px; }
+  .contact { padding-block: 76px; }
+  .nav-links { display: none; }
+  .glance { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g:nth-child(3) { padding-left: 0; border-left: 0; }
+  .g:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .pr-grid { grid-template-columns: minmax(0, 1fr); }
+  .pr:nth-child(odd) { border-right: 0; }
+  .pr:nth-child(-n+3) { border-bottom: 1px solid var(--line); }
+  .pr { padding: 30px 26px 32px; }
+  .svc-row { grid-template-columns: 48px minmax(0, 1fr); gap: 6px 16px; align-items: start; padding: 26px 0; }
+  .svc-row .ico { grid-row: span 2; }
+  .svc-row p { grid-column: 2; }
+  .svc-row:hover { padding-left: 0; padding-right: 0; background: transparent; }
+  /* projects become a swipeable row on phones */
+  .rail-bar { flex-direction: column; align-items: stretch; gap: 0; }
+  .rail-ctl { display: flex; margin-bottom: 18px; }
+  .rail { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 2px 12px; scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch; }
+  .rail::-webkit-scrollbar { display: none; }
+  .rail > * { flex: 0 0 auto; width: min(86vw, 360px); scroll-snap-align: start; }
+  .rail-hint { display: block; }
+  .pc-body h3 { font-size: 2.3rem; }
+}
+@media (max-width: 700px) {
+  .tl::before { left: 5px; transform: none; }
+  .tl-item, .tl-item:nth-child(even) { width: 100%; margin-left: 0; padding: 0 0 34px 34px; text-align: left; }
+  .tl-item::before, .tl-item:nth-child(even)::before { left: 0; right: auto; }
+}
+@media (max-width: 560px) {
+  .skills, .steps, .tiles, .wm { grid-template-columns: minmax(0, 1fr); }
+  .step, .step + .step { padding: 24px 0 6px; border-left: 0; }
+  .step + .step { border-top: 1px solid var(--line); }
+  .step:nth-child(n+3) { margin-top: 0; }
+  .entry { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .g { padding-right: 12px; }
+  .g + .g { padding-left: 18px; }
+  .pill-nav { padding-left: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .marq-track, .status i, .hero-grid > * { animation: none; }
+  .marq-track { flex-wrap: wrap; width: auto; }
+  .rv, .btn, .pcard, .tile, .wm-card, .arrow, .svc-row, .spot::before { transition: none; }
+  .js .rv { opacity: 1; transform: none; }
+}
+/* stats: 3 in a row on desktop, stacked on mobile */
+.glance { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 820px) {
+  .glance { grid-template-columns: minmax(0, 1fr); }
+  .glance .g, .glance .g + .g { display: flex; align-items: center; gap: 22px; padding: 24px 0; border-left: 0; }
+  .glance .g + .g { border-top: 1px solid var(--line); }
+  .glance .g .num { flex: none; min-width: 112px; font-size: 3.6rem; }
+  .glance .g p { margin-top: 0; max-width: none; font-size: 15px; }
+}
+
+/* nav: avatar on mobile */
+.nav-av { display: none; width: 40px; height: 40px; border-radius: 50%; overflow: hidden; background: var(--accent-soft); box-shadow: 0 0 0 2px #fff, 0 0 0 3px var(--accent-mid); flex: none; }
+.nav-av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; border-radius: 50%; }
+@media (max-width: 820px) {
+  .pill-nav { padding: 8px 8px 8px 20px; gap: 10px; }
+  .pill-nav > .btn.sm { display: none; }
+  .nav-av { display: block; margin-left: auto; }
+}
+
+/* premium background + 3D shapes */
+.bg-fx { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.orb { position: absolute; width: 560px; height: 560px; transform: translate3d(0, calc(var(--sy, 0) * var(--k, -.05) * 1px), 0); }
+.orb::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(closest-side, var(--c), transparent 70%); animation: drift 24s ease-in-out infinite alternate; }
+.orb.o1 { --c: rgba(11,107,87,.13); --k: -.06; left: -14%; top: -6%; }
+.orb.o2 { --c: rgba(184,137,59,.12); --k: -.1; right: -16%; top: 38%; width: 620px; height: 620px; }
+.orb.o2::before { animation-duration: 30s; animation-delay: -8s; }
+.orb.o3 { --c: rgba(53,181,143,.11); --k: -.03; left: 22%; bottom: -24%; width: 640px; height: 640px; }
+.orb.o3::before { animation-duration: 36s; animation-delay: -14s; }
+@keyframes drift { from { transform: translate3d(-40px, -20px, 0) scale(.92); } to { transform: translate3d(60px, 50px, 0) scale(1.1); } }
+
+.fx3d { position: absolute; inset: 0; pointer-events: none; perspective: 900px; z-index: 0; overflow: hidden; }
+.fx-item { position: absolute; animation: floaty 9s ease-in-out infinite; }
+.fx-item.f1 { right: 38%; top: 17%; }
+.fx-item.f2 { right: 8%; bottom: 6%; animation-duration: 12s; animation-delay: -4s; }
+.fx-item.f3 { left: 44%; bottom: 11%; animation-duration: 11s; animation-delay: -6s; }
+@keyframes floaty { 50% { transform: translateY(-22px); } }
+.cube { width: 84px; height: 84px; position: relative; transform-style: preserve-3d; animation: spin3d 26s linear infinite; }
+.cube.small { width: 46px; height: 46px; animation-duration: 20s; animation-direction: reverse; }
+.cube i { position: absolute; inset: 0; border: 1px solid rgba(11,107,87,.38); background: linear-gradient(135deg, rgba(255,255,255,.6), rgba(191,224,211,.28)); border-radius: 6px; }
+.cube i:nth-child(1) { transform: translateZ(42px); }
+.cube i:nth-child(2) { transform: rotateY(180deg) translateZ(42px); }
+.cube i:nth-child(3) { transform: rotateY(90deg) translateZ(42px); }
+.cube i:nth-child(4) { transform: rotateY(-90deg) translateZ(42px); }
+.cube i:nth-child(5) { transform: rotateX(90deg) translateZ(42px); }
+.cube i:nth-child(6) { transform: rotateX(-90deg) translateZ(42px); }
+.cube.small i:nth-child(1) { transform: translateZ(23px); }
+.cube.small i:nth-child(2) { transform: rotateY(180deg) translateZ(23px); }
+.cube.small i:nth-child(3) { transform: rotateY(90deg) translateZ(23px); }
+.cube.small i:nth-child(4) { transform: rotateY(-90deg) translateZ(23px); }
+.cube.small i:nth-child(5) { transform: rotateX(90deg) translateZ(23px); }
+.cube.small i:nth-child(6) { transform: rotateX(-90deg) translateZ(23px); }
+.cube.small i { border-color: rgba(184,137,59,.5); background: linear-gradient(135deg, rgba(255,255,255,.6), rgba(247,238,219,.5)); }
+@keyframes spin3d { to { transform: rotateX(360deg) rotateY(360deg); } }
+.ring { width: 150px; height: 150px; border-radius: 50%; border: 1.5px solid rgba(184,137,59,.55); box-shadow: inset 0 0 0 10px rgba(184,137,59,.06); animation: ringspin 16s linear infinite; }
+@keyframes ringspin { from { transform: rotateX(68deg) rotateZ(0deg); } to { transform: rotateX(68deg) rotateZ(360deg); } }
+@media (max-width: 820px) {
+  .fx-item.f1 { right: 6%; top: 150px; transform: scale(.7); }
+  .fx-item.f2, .fx-item.f3 { display: none; }
+}
+
+/* shine on hero accent word and buttons */
+.hero h1 em { background: linear-gradient(100deg, var(--accent) 25%, #4CCB9F 48%, var(--accent) 70%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; animation: shine 7s ease-in-out infinite; }
+@keyframes shine { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0 0; } }
+.btn { position: relative; overflow: hidden; }
+.btn::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-20deg); transition: left .6s ease; pointer-events: none; }
+.btn:hover::after { left: 130%; }
+@media (prefers-reduced-motion: reduce) { .orb::before, .fx-item, .cube, .ring, .hero h1 em { animation: none; } .hero h1 em { -webkit-text-fill-color: var(--accent); } }
+
+/* ---------- section animations (each section has its own) ---------- */
+/* headings: blur-in, eyebrow line grows */
+.js .sec-head h2 { opacity: 0; filter: blur(8px); transform: translateY(26px); transition: opacity .9s ease .15s, filter .9s ease .15s, transform .9s cubic-bezier(.2,.7,.2,1) .15s; }
+.js .sec-head.in h2 { opacity: 1; filter: none; transform: none; }
+.js .sec-head .eyebrow::before { width: 0; transition: width .9s cubic-bezier(.2,.7,.2,1) .3s; }
+.js .sec-head.in .eyebrow::before { width: 28px; }
+
+/* entrance styles per section */
+.js .rv.e-flip:not(.in) { opacity: 0; transform: perspective(900px) rotateX(-18deg) translateY(44px); transform-origin: 50% 0; }
+.js .rv.e-left:not(.in) { opacity: 0; transform: translateX(-46px); }
+.js .rv.e-right:not(.in) { opacity: 0; transform: translateX(46px); }
+.js .rv.e-zoom:not(.in) { opacity: 0; transform: scale(.88) translateY(18px); }
+.js .rv.e-tilt:not(.in) { opacity: 0; transform: translateY(34px) rotate(2.5deg); }
+.js .rv.e-pop:not(.in) { opacity: 0; transform: scale(.8) translateY(20px); }
+
+/* top line sweeps across stats, services and process */
+.sweep { position: relative; }
+.sweep::after { content: ""; position: absolute; left: 0; top: -1px; height: 2px; width: 0; background: linear-gradient(90deg, var(--accent), #35B58F); transition: width 1.6s cubic-bezier(.6,0,.2,1) .2s; pointer-events: none; }
+.sweep.vis::after { width: 100%; }
+
+/* services: icon pop and hover */
+.svc-row .ico { transition: transform .35s cubic-bezier(.3,1.6,.5,1), background .25s ease, color .25s ease; }
+.svc-row:hover .ico { transform: rotate(-10deg) scale(1.15); background: var(--accent); color: #fff; }
+.pr .ico { transition: transform .35s cubic-bezier(.3,1.6,.5,1), background .25s ease, color .25s ease; }
+.pr:hover .ico { transform: rotate(-10deg) scale(1.15); background: var(--accent); color: #fff; }
+
+/* quote: wipe-in text and slow moving colour */
+.quote { background: linear-gradient(115deg, #E5F2ED 0%, #D2EADF 35%, #E5F2ED 65%, #DAEEE5 100%); background-size: 250% 250%; animation: qmove 18s ease-in-out infinite; }
+@keyframes qmove { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.js .quote blockquote { clip-path: inset(-6% 100% -6% 0); }
+.js .quote.vis blockquote { clip-path: inset(-6% -4% -6% 0); transition: clip-path 1.5s cubic-bezier(.7,0,.2,1) .2s; }
+
+/* skills: items slide in one by one */
+.skill li:nth-child(1) { --i: 1; } .skill li:nth-child(2) { --i: 2; } .skill li:nth-child(3) { --i: 3; }
+.skill li:nth-child(4) { --i: 4; } .skill li:nth-child(5) { --i: 5; } .skill li:nth-child(6) { --i: 6; }
+.js .skill:not(.in) li { opacity: 0; }
+.js .skill.in li { animation: liin .55s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i) * 80ms + 250ms); }
+@keyframes liin { from { opacity: 0; transform: translateX(-14px); } }
+.skill li { transition: padding-left .2s ease, color .2s ease; }
+.skill li:hover { padding-left: 8px; color: var(--accent-ink); }
+
+/* process: numbers slide in */
+.js .step:not(.in)::before { opacity: 0; transform: translateY(14px); }
+.step::before { transition: opacity .8s ease .3s, transform .8s cubic-bezier(.2,.7,.2,1) .3s; }
+
+/* journey: line draws with scroll, dots pop */
+.js .tl::before { transform-origin: top; scale: 1 var(--tl, 0); }
+.js .tl-item::before { scale: 0; transition: scale .5s cubic-bezier(.3,1.7,.5,1) .25s; }
+.js .tl-item.in::before { scale: 1; }
+
+/* faq: answer slides open */
+.faq details[open] p { animation: faqin .4s cubic-bezier(.2,.7,.2,1); }
+@keyframes faqin { from { opacity: 0; transform: translateY(-8px); } }
+.faq summary { transition: padding-left .25s ease, color .25s ease; }
+.faq summary:hover { padding-left: 10px; color: var(--accent-ink); }
+
+/* contact: moving glow */
+.contact::before { animation: aurora 20s ease-in-out infinite alternate; }
+@keyframes aurora { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(-14%, 12%, 0) scale(1.3); } }
+.js .rows .row.rv:not(.in) { opacity: 0; transform: translateX(40px); }
+
+@media (prefers-reduced-motion: reduce) { .quote, .contact::before, .skill.in li, .faq details[open] p { animation: none; } }
+
+/* ================= desktop-only redesigns (mobile untouched) ================= */
+.qsteps { display: none; }
+@media (min-width: 821px) {
+  /* projects: compact sliding cards */
+  .rail-ctl { display: flex; margin-bottom: 60px; }
+  .rail { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -ms-overflow-style: none; padding: 12px 4px 28px; margin: -12px -4px 0; cursor: grab; -webkit-overflow-scrolling: touch; }
+  .rail::-webkit-scrollbar { display: none; }
+  .rail.dragging { cursor: grabbing; scroll-snap-type: none; }
+  .rail.dragging * { user-select: none; }
+  .rail > * { flex: 0 0 calc((100% - 40px) / 3); scroll-snap-align: start; }
+  .rail-hint { display: block; margin-top: 0; }
+  .pc-body { padding: 26px 24px 24px; }
+  .pc-body h3 { font-size: 2.1rem; }
+  .pc-sub { font-size: 14px; }
+  .pc-desc { font-size: 14px; margin-top: 10px; }
+  .pc-body summary { font-size: 13.5px; padding: 12px 0; }
+  .tags { padding-top: 14px; }
+
+  /* quote: centred, smaller, with steps */
+  .quote .qgrid { grid-template-columns: minmax(0, 1fr); gap: 0; justify-items: center; text-align: center; }
+  .quote .qgrid::before { content: "\201C"; font-family: var(--serif); font-size: 7rem; line-height: .7; height: 3.2rem; color: var(--accent-mid); }
+  .quote blockquote { font-size: clamp(2.6rem, 4.8vw, 4.2rem); max-width: 20ch; margin-inline: auto; }
+  .quote cite { margin-top: 22px; }
+  .quote .qside { margin: 26px auto 0; max-width: 60ch; font-size: 1.05rem; }
+  .qsteps { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 34px; flex-wrap: wrap; }
+  .qsteps span { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.75); border: 1px solid var(--accent-mid); border-radius: 999px; padding: 10px 20px 10px 12px; font-size: 14px; font-weight: 500; color: var(--accent-ink); transition: transform .25s ease, background .25s ease; }
+  .qsteps span:hover { transform: translateY(-3px); background: #fff; }
+  .qsteps b { font-family: var(--font-mono); font-weight: 500; font-size: 11px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; }
+  .qsteps i { width: 34px; height: 1px; background: var(--accent); opacity: .5; }
+
+  /* what you get: four separate cards */
+  .pr-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; border: 0; background: transparent; box-shadow: none; border-radius: 0; overflow: visible; counter-reset: pr; }
+  .pr-grid .pr:nth-child(n) { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 28px 24px 30px; box-shadow: var(--shadow); position: relative; transition: border-color .3s ease, box-shadow .3s ease; }
+  .pr-grid .pr:hover { border-color: var(--accent-mid); box-shadow: 0 30px 56px -34px rgba(7,70,58,.45); }
+  .pr::after { counter-increment: pr; content: "0" counter(pr); position: absolute; top: 20px; right: 22px; font-family: var(--serif); font-style: italic; font-size: 1.7rem; line-height: 1; color: var(--accent-mid); }
+  .pr .ico { margin-bottom: 36px; }
+  .pr h3 { font-size: 1.15rem; }
+  .pr p { font-size: 14.5px; }
+
+  /* experience and education: cards with date pills */
+  .cols { gap: 40px; align-items: start; }
+  .col-title { font-size: 2rem; margin-bottom: 18px; display: flex; align-items: center; gap: 12px; }
+  .col-title::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); }
+  .cols .entry, .cols .entry:last-child { display: block; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 18px; padding: 22px 26px 24px; margin-bottom: 14px; box-shadow: var(--shadow); transition: border-color .3s ease, box-shadow .3s ease; }
+  .cols .entry:hover { border-color: var(--accent-mid); border-left-color: var(--accent); box-shadow: 0 26px 46px -32px rgba(7,70,58,.4); }
+  .cols .entry .when { display: inline-block; padding: 4px 12px; margin-bottom: 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 11.5px; }
+  .cols .entry h4 { font-size: 1.15rem; }
+}
+@media (min-width: 821px) and (max-width: 1040px) {
+  .rail > * { flex-basis: calc((100% - 20px) / 2); }
+  .pr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+</style>
+
+<div class="progress" id="bar" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="pill-nav">
+      <a class="brand" href="#top" aria-label="Fatima Soharwardi, home"><i></i>Fatima Soharwardi</a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#hire">Work with me</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn sm" href="#contact">Get in touch</a>
+      <a class="nav-av" href="#top" aria-label="Back to top"><img src="fatima.jpg" alt="" width="40" height="40" onerror="this.style.display='none'"></a>
+    </div>
+  </div>
+</header>
+
+<div class="bg-fx" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+
+<main id="top">
+  <div class="hero grain">
+    <div class="blob2" aria-hidden="true"></div>
+    <div class="fx3d" aria-hidden="true">
+      <div class="fx-item f1"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="fx-item f2"><div class="ring"></div></div>
+      <div class="fx-item f3"><div class="cube small"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="wrap hero-grid">
+      <div>
+        <div class="status"><i></i> Got a project? Bring it to me</div>
+        <h1>I build web apps that <em>work front to back.</em></h1>
+        <p class="lead">I'm Fatima, a full stack web developer from Karachi working with PHP, Laravel and MySQL. I build the whole thing, from the database and backend to clean screens that work on any device.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Say hello</a>
+          <a class="btn ghost" href="#work">See projects</a>
+        </div>
+        <div class="facts">
+          <span><b>Karachi</b>, Pakistan</span>
+          <span><b>Full stack</b> · PHP · Laravel · MySQL</span>
+          <span>Aptech graduate, 2025</span>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="frame"><img src="fatima.jpg" alt="Portrait of Fatima Soharwardi" width="400" height="400"></div>
+        <div class="cap">Fatima Soharwardi</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marq" aria-hidden="true">
+    <div class="marq-track">
+      <span>PHP</span><span>Laravel</span><span>MySQL</span><span>Database design</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>jQuery</span><span>Git</span><span>Flutter, learning</span><span>Dart, learning</span>
+      <span>PHP</span><span>Laravel</span><span>MySQL</span><span>Database design</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>jQuery</span><span>Git</span><span>Flutter, learning</span><span>Dart, learning</span>
+    </div>
+  </div>
+
+  <section class="nb">
+    <div class="wrap">
+      <div class="glance">
+        <div class="g"><div class="num">4+</div><p>years of teaching before and alongside software</p></div>
+        <div class="g"><div class="num">30+</div><p>projects completed</p></div>
+        <div class="g"><div class="num">10+</div><p>technologies and tools across the backend, frontend and database</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="border-top:0;padding-top:24px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">About</div><h2>Practical software for <em>real businesses</em></h2></div>
+        <p>I care about the parts of a system people depend on every day: the database, the logic behind it, and the screens they actually use.</p>
+      </div>
+      <div class="about-grid">
+        <div class="prose">
+          <p>I'm a full stack web developer from Karachi. I completed my IT course at Aptech, and since then I've worked on freelance projects, from business management systems to full web applications.</p>
+          <p>Working on real projects taught me how business workflows operate, and how to build databases, backends and interfaces that fit together and solve real problems.</p>
+          <p>Before development, I taught for a few years. That made me better at explaining things clearly and breaking problems down step by step. I also completed a Digital Marketing course, which helps me understand how businesses build their online presence.</p>
+          <p>Right now I'm learning Flutter and Dart. If you have a project in mind, send it my way.</p>
+        </div>
+        <div class="about-side">
+          <div class="mini"><h3>Front to back</h3><p>Database, backend and screens by one developer, so a project can go from idea to launch without hand-offs.</p></div>
+          <div class="mini"><h3>Clear communication</h3><p>Three years of teaching taught me to explain technical things in plain words.</p></div>
+          <div class="mini"><h3>Understands the business side</h3><p>My marketing training helps me think about how a product shows up online.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap" data-rail>
+      <div class="rail-bar">
+        <div class="sec-head">
+          <div><div class="eyebrow">Selected work</div><h2>Selected <em>projects</em></h2></div>
+          <p>A selection of web applications, from billing and testing systems to everyday shop, school and rental tools.</p>
+        </div>
+        <div class="rail-ctl">
+          <button class="arrow" type="button" data-dir="-1" aria-label="Previous project">&larr;</button>
+          <button class="arrow" type="button" data-dir="1" aria-label="Next project">&rarr;</button>
+        </div>
+      </div>
+      <div class="rail" tabindex="0" role="region" aria-label="Projects">
+        <article class="pcard spot">
+          <div class="pc-body">
+            <div class="pc-meta">2026 · Garment industry</div>
+            <h3>HisabGhar</h3>
+            <p class="pc-sub">Garment ERP and Accounting System</p>
+            <p class="pc-desc">A web-based system for garment businesses. It brings jobs, fabric, production, sales, expenses and accounts into one place.</p>
+            <details>
+              <summary>See the 6 modules</summary>
+              <ul class="pc-list">
+                <li><span>01</span>Job management</li>
+                <li><span>02</span>Fabric inventory</li>
+                <li><span>03</span>Production tracking</li>
+                <li><span>04</span>Sales and billing</li>
+                <li><span>05</span>Expense management</li>
+                <li><span>06</span>Ledger and financial reporting</li>
+              </ul>
+              <p class="pc-focus"><b>My focus:</b> backend development, database design, business logic, and making sure every ledger entry and report balances correctly.</p>
+            </details>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span><span class="tag">jQuery</span></div>
+          </div>
+        </article>
+        <article class="pcard spot">
+          <div class="pc-body">
+            <div class="pc-meta">Product testing</div>
+            <h3>SRS Testing</h3>
+            <p class="pc-sub">Electrical Product Testing and Management System</p>
+            <p class="pc-desc">Connects manufacturers with an administrative testing team: product registration, testing workflows, result management and communication.</p>
+            <details>
+              <summary>How a product moves through it</summary>
+              <ul class="pc-list">
+                <li><span>01</span>Manufacturer registers a product for testing</li>
+                <li><span>02</span>Administrators review the submission</li>
+                <li><span>03</span>Testing is performed and results recorded</li>
+                <li><span>04</span>The report is shared back with the manufacturer</li>
+              </ul>
+            </details>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span></div>
+          </div>
+        </article>
+        <article class="pcard spot">
+          <div class="pc-body">
+            <div class="pc-meta">Tailoring</div>
+            <h3>DarziDesk</h3>
+            <p class="pc-sub">Tailor shop order and measurement manager</p>
+            <p class="pc-desc">Keeps every customer's measurements, order, delivery date and payment in one place, so nothing is lost in a notebook.</p>
+            <details>
+              <summary>See the modules</summary>
+              <ul class="pc-list"><li><span>01</span>Customer measurement profiles</li><li><span>02</span>Orders with delivery dates</li><li><span>03</span>Worker assignment and progress</li><li><span>04</span>Advance and balance payments</li></ul>
+              <p class="pc-focus"><b>Focus:</b> a clear balance for every order, with no manual calculation.</p>
+            </details>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span></div>
+          </div>
+        </article>
+        <article class="pcard spot">
+          <div class="pc-body">
+            <div class="pc-meta">Retail</div>
+            <h3>DukaanKhata</h3>
+            <p class="pc-sub">Udhaar (credit) ledger for neighbourhood shops</p>
+            <p class="pc-desc">Replaces the udhaar notebook. Each customer has an account, and every sale and payment is recorded against it.</p>
+            <details>
+              <summary>See the modules</summary>
+              <ul class="pc-list"><li><span>01</span>Customer credit accounts</li><li><span>02</span>Daily sales entry</li><li><span>03</span>Payment reminders via WhatsApp link</li><li><span>04</span>Monthly summary report</li></ul>
+              <p class="pc-focus"><b>Focus:</b> ledger balances that always match the entries behind them.</p>
+            </details>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span><span class="tag">jQuery</span></div>
+          </div>
+        </article>
+        <article class="pcard spot">
+          <div class="pc-body">
+            <div class="pc-meta">Education</div>
+            <h3>FeeFlow</h3>
+            <p class="pc-sub">School fee and student records system</p>
+            <p class="pc-desc">Built from my own teaching background: classes, students and fee vouchers handled together, with defaulters easy to spot.</p>
+            <details>
+              <summary>See the modules</summary>
+              <ul class="pc-list"><li><span>01</span>Student and class records</li><li><span>02</span>Monthly fee vouchers</li><li><span>03</span>Discounts and late fees</li><li><span>04</span>Defaulter and collection reports</li></ul>
+              <p class="pc-focus"><b>Focus:</b> accurate fee totals per student, class and month.</p>
+            </details>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span></div>
+          </div>
+        </article>
+        <article class="pcard spot">
+          <div class="pc-body">
+            <div class="pc-meta">Garment</div>
+            <h3>PieceRate</h3>
+            <p class="pc-sub">Wage system for stitching units</p>
+            <p class="pc-desc">Workers are paid per piece. This records daily piece counts, operation rates, advances and deductions, and prints weekly pay slips.</p>
+            <details>
+              <summary>See the modules</summary>
+              <ul class="pc-list"><li><span>01</span>Daily piece counts per worker</li><li><span>02</span>Rate per operation</li><li><span>03</span>Advances and deductions</li><li><span>04</span>Weekly pay slips</li></ul>
+              <p class="pc-focus"><b>Focus:</b> wages that can be traced back to each day's entries.</p>
+            </details>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span></div>
+          </div>
+        </article>
+        <article class="pcard spot">
+          <div class="pc-body">
+            <div class="pc-meta">Real estate</div>
+            <h3>RentRoll</h3>
+            <p class="pc-sub">Property rent and tenant tracker</p>
+            <p class="pc-desc">Properties, units and tenants with monthly rent vouchers, utility bill splits and a clear view of who has paid.</p>
+            <details>
+              <summary>See the modules</summary>
+              <ul class="pc-list"><li><span>01</span>Properties and units</li><li><span>02</span>Monthly rent vouchers</li><li><span>03</span>Utility bill splitting</li><li><span>04</span>Due-date alerts</li></ul>
+              <p class="pc-focus"><b>Focus:</b> a running balance per tenant and per property.</p>
+            </details>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span></div>
+          </div>
+        </article>
+        <article class="pcard spot">
+          <div class="pc-body">
+            <div class="pc-meta">E-commerce</div>
+            <h3>ShopShelf</h3>
+            <p class="pc-sub">Online catalogue with WhatsApp ordering</p>
+            <p class="pc-desc">A simple catalogue for home sellers. Customers fill a cart and the order reaches the seller on WhatsApp, then is tracked in a dashboard.</p>
+            <details>
+              <summary>See the modules</summary>
+              <ul class="pc-list"><li><span>01</span>Product catalogue</li><li><span>02</span>Cart to WhatsApp order</li><li><span>03</span>Order status tracking</li><li><span>04</span>Sales dashboard</li></ul>
+              <p class="pc-focus"><b>Focus:</b> a fast, mobile-first shop front that helps small sellers get found online.</p>
+            </details>
+            <div class="tags"><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="rail-hint">Swipe sideways or use the arrows.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">What I do</div><h2>How I <em>can help</em></h2></div>
+        <p>Many small businesses still run on paper, spreadsheets and memory. I build web applications that replace that with something reliable.</p>
+      </div>
+      <div class="svc-list">
+        <div class="svc-row">
+          <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+          <h3>Business web apps</h3>
+          <p>Admin panels and management systems built with Laravel for the way your business works.</p>
+        </div>
+        <div class="svc-row">
+          <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+          <h3>Database design</h3>
+          <p>Clean MySQL structures for any kind of data, so everything stays consistent and easy to query.</p>
+        </div>
+        <div class="svc-row">
+          <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div>
+          <h3>Dashboards and reports</h3>
+          <p>Admin dashboards, invoices and reports that turn stored data into clear answers.</p>
+        </div>
+        <div class="svc-row">
+          <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M9 20h6M12 16v4M8 10l2 2 4-4"/></svg></div>
+          <h3>Responsive interfaces</h3>
+          <p>Clean screens in HTML, CSS, Bootstrap and JavaScript that work on a phone as well as a desktop.</p>
+        </div>
+        <div class="svc-row">
+          <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+          <h3>Fixes and updates</h3>
+          <p>Debugging, testing and extending PHP and Laravel projects, then deploying them.</p>
+        </div>
+        <div class="svc-row">
+          <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Plain-language updates</h3>
+          <p>I explain what I'm building and why in simple words, a habit from years of teaching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap qgrid">
+      <div>
+        <blockquote>Bring the idea. I'll put it <em>on screen.</em></blockquote>
+        <cite>How I work on every project</cite>
+      </div>
+      <p class="qside">Tell me what you have in mind and I'll turn it into something real you can click and use. I plan the database and the logic first, build the screens on top, and test everything before I call it finished.</p>
+      <div class="qsteps" aria-hidden="true"><span><b>01</b>Plan the database</span><i></i><span><b>02</b>Build the screens</span><i></i><span><b>03</b>Test everything</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">What you get</div><h2>When we <em>work together</em></h2></div>
+        <p>Four things you can count on.</p>
+      </div>
+      <div class="pr-grid">
+        <div class="pr"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3>One person, the whole stack</h3><p>Database, backend and interface from the same developer, so everything fits together.</p></div>
+        <div class="pr"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div><h3>Tested before it reaches you</h3><p>I check every feature and every calculation, and fix what breaks before you see it.</p></div>
+        <div class="pr"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Plain words, regular updates</h3><p>I explain what I am building and why, so you always know where the project stands.</p></div>
+        <div class="pr"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><h3>Built for the people who use it</h3><p>I start from the work people do every day, not from a list of features.</p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">Skills</div><h2>What I <em>work with</em></h2></div>
+        <p>Backend, database and interface: the whole stack, plus the tools I use to ship it.</p>
+      </div>
+      <div class="skills">
+        <div class="skill"><h3>Backend</h3><ul><li>PHP</li><li>Laravel</li><li>MySQL</li><li>Database design</li></ul></div>
+        <div class="skill"><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>jQuery</li></ul></div>
+        <div class="skill"><h3>Tools</h3><ul><li>Git</li><li>Version control</li></ul></div>
+        <div class="skill learning"><h3>Learning now</h3><ul><li>Flutter</li><li>Dart</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">Process</div><h2>How I work <em>on a project</em></h2></div>
+        <p>The same steps each time, so nothing important gets skipped.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Understand the work</h3><p>I learn how the business runs day to day before I write any code.</p></div>
+        <div class="step"><h3>Design the database</h3><p>Tables and relationships come first. Good structure makes everything after it easier.</p></div>
+        <div class="step"><h3>Build and connect</h3><p>Backend logic, then responsive screens on top of it.</p></div>
+        <div class="step"><h3>Test and deploy</h3><p>I check the numbers, fix what breaks, and take it live.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">Journey</div><h2>From classroom <em>to code</em></h2></div>
+        <p>A few years of teaching, then a steady move into software.</p>
+      </div>
+      <div class="tl">
+        <div class="tl-item"><div class="when">Dec 2022</div><h3>Started teaching</h3><p>Began as a teacher at Islamic Academy in Karachi.</p></div>
+        <div class="tl-item"><div class="when">Sep 2024</div><h3>Joined Aptech</h3><p>Started the Professional Course in Information Technology.</p></div>
+        <div class="tl-item"><div class="when">Oct 2024</div><h3>Began freelancing</h3><p>Started building business applications as a freelance web developer.</p></div>
+        <div class="tl-item"><div class="when">Jun 2025</div><h3>Digital Marketing</h3><p>Took the Bano Qabil course at Alkhidmat Karachi.</p></div>
+        <div class="tl-item"><div class="when">Sep 2025</div><h3>Finished Aptech</h3><p>Completed the course with PHP, Laravel and MySQL projects.</p></div>
+        <div class="tl-item"><div class="when">Feb 2026</div><h3>Freelance projects</h3><p>Worked on a wide range of freelance web projects, from management systems to full web applications.</p></div>
+        <div class="tl-item now"><div class="when">2026</div><h3>Learning Flutter</h3><p>Dart and Flutter at Alkhidmat Karachi. In progress.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">Background</div><h2>Experience <em>and education</em></h2></div>
+        <p>The details behind the timeline.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h3 class="col-title">Experience</h3>
+          <div class="entry">
+            <div class="when">Oct 2024 – Present</div>
+            <div>
+              <h4>Freelance Web Developer</h4>
+              <div class="org">Freelance</div>
+              <p>Building business applications with PHP, Laravel and MySQL. Backend development, database design and responsive interfaces, from development and debugging to testing and deployment for client projects.</p>
+            </div>
+          </div>
+          <div class="entry">
+            <div class="when">Dec 2022 – Present</div>
+            <div>
+              <h4>Teacher</h4>
+              <div class="org">Islamic Academy, Karachi</div>
+              <p>Delivered structured lessons matched to each student's level and needs. Prepared lesson plans and explained concepts in a clear, easy-to-follow way.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="col-title">Education</h3>
+          <div class="entry">
+            <div class="when">Sep 2024 – Sep 2025</div>
+            <div>
+              <h4>Professional Course, Information Technology</h4>
+              <div class="org">Aptech Pakistan</div>
+              <p>Programming, web development and database management. Practical work with PHP, Laravel, MySQL, HTML, CSS and JavaScript.</p>
+            </div>
+          </div>
+          <div class="entry">
+            <div class="when">Jun 2025 – Oct 2025</div>
+            <div>
+              <h4>Digital Marketing Course</h4>
+              <div class="org">Alkhidmat Karachi, Bano Qabil Program</div>
+              <p>Digital marketing fundamentals, social media marketing, online promotion and building an online presence.</p>
+            </div>
+          </div>
+          <div class="entry">
+            <div class="when">Expected 2026</div>
+            <div>
+              <h4>Flutter App Development</h4>
+              <div class="org">Alkhidmat Karachi</div>
+              <p>Dart and Flutter for mobile app development.</p>
+              <span class="prog">In progress</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hire">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">Work with me</div><h2>What I can <em>do for you</em></h2></div>
+        <p>From a simple website to a full management system, I can take care of the whole build.</p>
+      </div>
+      <div class="wm compact">
+        <div class="wm-card"><div class="k">Web apps</div><h3>Business systems</h3><p>Inventory, billing, production, school, shop or rental management, built around how you work.</p></div>
+        <div class="wm-card"><div class="k">Websites</div><h3>Websites and online stores</h3><p>Portfolio sites, landing pages and shop fronts that look right on a phone and a desktop.</p></div>
+        <div class="wm-card"><div class="k">Dashboards</div><h3>Admin panels and reports</h3><p>Dashboards, user roles, invoices and reports that make your data easy to use.</p></div>
+        <div class="wm-card"><div class="k">Backend</div><h3>Databases and APIs</h3><p>MySQL design, Laravel backends and APIs that keep your data consistent.</p></div>
+        <div class="wm-card"><div class="k">Improve</div><h3>Fixes and new features</h3><p>Debugging, new modules and clean-ups on an existing PHP or Laravel project.</p></div>
+        <div class="wm-card"><div class="k">Launch</div><h3>Testing and deployment</h3><p>I test it properly, take it live, and help with updates after that.</p></div>
+      </div>
+      <div class="wm-cta"><a class="btn" href="#contact">Tell me what you need</a></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">Questions</div><h2>Quick <em>answers</em></h2></div>
+        <p>The things people usually ask before we start.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>What can you build?</summary>
+          <p>Anything that lives on the web: business systems, websites, dashboards, online shops and more. Laravel and MySQL behind the scenes, clean responsive screens in front.</p>
+        </details>
+        <details>
+          <summary>I only have a rough idea. Is that enough?</summary>
+          <p>That is how most projects start. Tell me what you are trying to do, even if it is messy, and we will turn it into a clear plan together.</p>
+        </details>
+        <details>
+          <summary>Can you work on my existing project?</summary>
+          <p>Yes. I can debug, clean up, extend or add new modules to a PHP or Laravel project. Send me the details and I will tell you honestly what I would do.</p>
+        </details>
+        <details>
+          <summary>Will it work on phones?</summary>
+          <p>Yes. Everything I build is responsive, so it feels as good on a phone as it does on a desktop.</p>
+        </details>
+        <details>
+          <summary>Do you build mobile apps?</summary>
+          <p>Web apps that feel at home on a phone, yes. Native mobile apps are next: I am learning Flutter and Dart right now.</p>
+        </details>
+        <details>
+          <summary>How do we start?</summary>
+          <p>Send me a short message about what you need. I will reply, ask a few questions, and we go from there.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact grain" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Have a project <em>in mind?</em></h2>
+        <p class="lead">Tell me what you need. A short message is enough, and I'll reply.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:fatimasoharwardi@icloud.com">Email me</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/fatima-soharwardi" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="rows">
+        <div class="row">
+          <div><div class="k">Email</div><span class="v" id="mail">fatimasoharwardi@icloud.com</span></div>
+          <button class="copy" id="copyBtn" type="button">Copy</button>
+        </div>
+        <div class="row">
+          <div><div class="k">LinkedIn</div><a class="v" href="https://www.linkedin.com/in/fatima-soharwardi" target="_blank" rel="noopener">linkedin.com/in/fatima-soharwardi</a></div>
+        </div>
+        <div class="row">
+          <div><div class="k">Location</div><span class="v">Karachi, Pakistan</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Fatima Soharwardi</span>
+    <a href="#top">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* reading progress */
+  var bar = document.getElementById('bar');
+  function prog() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+    if (bar) bar.style.transform = 'scaleX(' + p + ')';
+  }
+  window.addEventListener('scroll', prog, { passive: true });
+  window.addEventListener('resize', prog);
+  prog();
+
+  /* gentle reveal on scroll (content stays readable if this never runs) */
+  if (!still && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('js');
+    var sel = '.sec-head, .g, .mini, .pcard, .svc-row, .pr, .tile, .skill, .step, .tl-item, .entry, .wm-card, .faq details, .quote .wrap > *';
+    var items = document.querySelectorAll(sel);
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.08, rootMargin: '0px 0px -4% 0px' });
+    items.forEach(function (el) {
+      el.classList.add('rv');
+      var sib = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.transitionDelay = ((sib % 4) * 70) + 'ms';
+      io.observe(el);
+    });
+  }
+
+  /* spotlight on cards */
+  document.querySelectorAll('.spot').forEach(function (el) {
+    el.addEventListener('pointermove', function (e) {
+      var r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  /* projects: swipe row on phones */
+  document.querySelectorAll('[data-rail]').forEach(function (box) {
+    var track = box.querySelector('.rail');
+    var prev = box.querySelector('[data-dir="-1"]');
+    var next = box.querySelector('[data-dir="1"]');
+    if (!track || !prev || !next) return;
+    function step() {
+      var first = track.children[0];
+      var gap = parseFloat(getComputedStyle(track).columnGap) || 16;
+      return first ? first.getBoundingClientRect().width + gap : 300;
+    }
+    function update() {
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+    }
+    function go(dir) { track.scrollBy({ left: dir * step(), behavior: still ? 'auto' : 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('scroll', update, { passive: true });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    });
+    window.addEventListener('resize', update);
+    update();
+  });
+
+  /* 3D tilt on cards and portrait (mouse devices only) */
+  var fine = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (fine && !still) {
+    document.querySelectorAll('.pcard, .wm-card, .skill, .mini').forEach(function (el) {
+      el.addEventListener('pointerenter', function () { el.classList.add('tilt'); el.style.transitionDelay = '0ms'; });
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5) * 2);
+        el.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5) * 2);
+      });
+      el.addEventListener('pointerleave', function () { el.style.setProperty('--px', 0); el.style.setProperty('--py', 0); });
+    });
+    var pt = document.querySelector('.portrait'), hero = document.querySelector('.hero');
+    if (pt && hero) {
+      hero.addEventListener('pointermove', function (e) {
+        var r = pt.getBoundingClientRect();
+        var px = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (window.innerWidth / 2)));
+        var py = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (window.innerHeight / 2)));
+        pt.style.setProperty('--px', px); pt.style.setProperty('--py', py);
+      });
+      hero.addEventListener('pointerleave', function () { pt.style.setProperty('--px', 0); pt.style.setProperty('--py', 0); });
+    }
+  }
+
+  /* page background parallax */
+  var fx = document.querySelector('.bg-fx');
+  if (fx && !still) {
+    var tick = false;
+    window.addEventListener('scroll', function () {
+      if (tick) return; tick = true;
+      requestAnimationFrame(function () { fx.style.setProperty('--sy', window.scrollY); tick = false; });
+    }, { passive: true });
+  }
+
+  /* in-page links: scroll reliably (also inside embedded previews) */
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href').slice(1);
+      var behavior = still ? 'auto' : 'smooth';
+      if (!id || id === 'top') { e.preventDefault(); window.scrollTo({ top: 0, behavior: behavior }); return; }
+      var t = document.getElementById(id);
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: behavior, block: 'start' }); }
+    });
+  });
+
+  /* section animations */
+  if (document.documentElement.classList.contains('js')) {
+    function tag(sel, cls) { document.querySelectorAll(sel).forEach(function (el) { el.classList.add(cls); }); }
+    tag('.pcard', 'e-flip');
+    tag('.about-side .mini', 'e-right');
+    tag('.svc-row', 'e-left');
+    tag('.pr', 'e-zoom');
+    tag('.skill', 'e-tilt');
+    tag('.step', 'e-pop');
+    tag('.entry', 'e-left');
+    tag('.wm-card', 'e-zoom');
+    document.querySelectorAll('.tl-item').forEach(function (el, i) { el.classList.add('rv', i % 2 ? 'e-right' : 'e-left'); });
+
+    /* extra items that were not in the base reveal list */
+    var extra = document.querySelectorAll('.tl-item, .rows .row');
+    var ioX = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); ioX.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.rows .row').forEach(function (el, i) { el.classList.add('rv'); el.style.transitionDelay = (i * 90) + 'ms'; });
+    extra.forEach(function (el) { if (!el.classList.contains('in')) ioX.observe(el); });
+
+    /* containers that get a "visible" flag */
+    tag('.glance, .steps, .svc-list', 'sweep');
+    var ioV = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('vis'); ioV.unobserve(e.target); } });
+    }, { threshold: 0.25 });
+    document.querySelectorAll('.sweep, .quote').forEach(function (el) { ioV.observe(el); });
+
+    /* count-up numbers */
+    var ioN = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        ioN.unobserve(e.target);
+        var el = e.target, n = +el.dataset.n, suf = el.dataset.suf, t0 = null;
+        function frame(t) {
+          if (t0 === null) t0 = t;
+          var k = Math.min(1, (t - t0) / 1500), v = Math.round(n * (1 - Math.pow(1 - k, 3)));
+          el.textContent = v + suf;
+          if (k < 1) requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('.glance .num').forEach(function (el) {
+      var m = el.textContent.trim().match(/^(\d+)(.*)$/);
+      if (!m) return;
+      el.dataset.n = m[1]; el.dataset.suf = m[2]; el.textContent = '0' + m[2];
+      ioN.observe(el);
+    });
+
+    /* journey line follows the scroll */
+    var tl = document.querySelector('.tl');
+    if (tl) {
+      function tlProg() {
+        var r = tl.getBoundingClientRect();
+        var k = (window.innerHeight * 0.75 - r.top) / r.height;
+        tl.style.setProperty('--tl', Math.max(0, Math.min(1, k)));
+      }
+      window.addEventListener('scroll', tlProg, { passive: true });
+      window.addEventListener('resize', tlProg);
+      tlProg();
+    }
+  }
+
+  /* projects: drag to slide with the mouse */
+  document.querySelectorAll('.rail').forEach(function (rail) {
+    var down = false, moved = false, sx = 0, sl = 0;
+    rail.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0 || window.innerWidth <= 820) return;
+      if (e.target.closest('summary, a, button')) return;
+      down = true; moved = false; sx = e.clientX; sl = rail.scrollLeft;
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!down) return;
+      var dx = e.clientX - sx;
+      if (!moved && Math.abs(dx) > 5) { moved = true; rail.classList.add('dragging'); }
+      if (moved) rail.scrollLeft = sl - dx;
+    });
+    function end() { if (!down) return; down = false; rail.classList.remove('dragging'); }
+    window.addEventListener('pointerup', end);
+    window.addEventListener('pointercancel', end);
+  });
+
+  /* copy email */
+  var btn = document.getElementById('copyBtn');
+  var mail = document.getElementById('mail');
+  if (btn && mail) {
+    btn.addEventListener('click', function () {
+      var text = mail.textContent.trim();
+      function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1800); }
+      function fallback() {
+        var r = document.createRange(); r.selectNodeContents(mail);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        btn.textContent = 'Selected'; setTimeout(function () { btn.textContent = 'Copy'; }, 1800);
+      }
+      try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+    });
+  }
+})();
+</script>
+
+</body></html>
